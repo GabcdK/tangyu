@@ -1,0 +1,54 @@
+/* 引入字体文件 */
+@font-face {
+  font-family: 'HarmonyOS_Sans';
+  font-style: normal;
+  font-display: swap;
+  src: url('@/assets/fonts/HarmonyOS_Sans.subset.woff2') format('woff2');
+}
+
+:root {
+  /* 基础颜色 - Modern Blue Theme */
+  --bg-color: #F0F5FF;
+  --bg-card-color: #ffffff;
+  --text-color: #000000;
+  --text-color2: #ffffff;
+  --primary-color: #1677FF;
+  --primary-color-hover: #4096ff;
+  --primary-color-active: #0958d9;
+  --card-color: white;
+
+  /* 色阶 - Blue Scale */
+  --color-1: #001529;
+  /* Deepest Navy */
+  --color-2: #002c8c;
+  /* Deep Blue */
+  --color-3: #0958d9;
+  /* Strong Blue */
+  --color-4: #1677FF;
+  /* Primary Blue */
+  --color-5: #4096ff;
+  /* Bright Blue */
+  --color-6: #69b1ff;
+  /* Light Blue */
+  --color-7: #bae0ff;
+  /* Pale Blue */
+
+  /* 聊天界面变量 */
+  --chat-bg: #f5f7fa;
+  --chat-user-bubble: var(--color-4);
+  --chat-ai-bubble: var(--bg-card-color);
+  --chat-bubble-shadow: rgba(0, 0, 0, 0.05);
+  --chat-input-bg: var(--bg-card-color);
+  --chat-border: #e6f4ff;
+  --chat-input-text: var(--text-color);
+  --chat-placeholder: #8c8c8c;
+}
+
+body {
+  transition: background-color 0.3s, color 0.3s;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  font-family: 'HarmonyOS_Sans';
+  transition: all 0.3s;
+  box-sizing: border-box;
+}

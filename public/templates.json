@@ -1,0 +1,83 @@
+[
+  {
+    "id": "202501",
+    "name": "简洁模板-单栏",
+    "description": "简约而不简单的单栏简历模板。",
+    "folderPath": "templateA",
+    "thumbnail": "preview.jpg",
+    "author": "吃猫的鱼",
+    "link": "https://github.com/weidong-repo"
+  },
+  {
+    "id": "202502",
+    "name": "简洁模板-单栏",
+    "description": "简约而不简单的简历模板。",
+    "folderPath": "templateB",
+    "thumbnail": "preview.jpg",
+    "author": "AI",
+    "link": "https://github.com/weidong-repo"
+  },
+  {
+    "id": "202503",
+    "name": "简洁模板-双栏",
+    "description": "AI构建的简洁双栏简历模板",
+    "folderPath": "templateC",
+    "thumbnail": "preview.jpg",
+    "author": "AI",
+    "link": "https://github.com/weidong-repo"
+  },
+  {
+    "id": "202504",
+    "name": "简洁模板-单栏",
+    "description": "AI构建的简洁单栏简历模板",
+    "folderPath": "templateD",
+    "thumbnail": "preview.jpg",
+    "author": "AI",
+    "link": "https://github.com/weidong-repo"
+  },
+  {
+    "id": "202505",
+    "name": "现代商务-蓝调",
+    "description": "专业商务风格，适合各类职场人士。",
+    "folderPath": "templateE",
+    "thumbnail": "preview.jpg",
+    "author": "AI Assistant",
+    "link": "#"
+  },
+  {
+    "id": "202506",
+    "name": "极简侧栏-灰阶",
+    "description": "左侧栏布局，信息层级分明，极简清爽。",
+    "folderPath": "templateF",
+    "thumbnail": "preview.jpg",
+    "author": "AI Assistant",
+    "link": "#"
+  },
+  {
+    "id": "202507",
+    "name": "极简中心-雅白",
+    "description": "内容居中对齐，优雅的留白，突显核心内容。",
+    "folderPath": "templateG",
+    "thumbnail": "preview.jpg",
+    "author": "AI Assistant",
+    "link": "#"
+  },
+  {
+    "id": "202508",
+    "name": "创意设计-炫彩",
+    "description": "大胆的色彩运用，适合设计师或创意工作者。",
+    "folderPath": "templateH",
+    "thumbnail": "preview.jpg",
+    "author": "AI Assistant",
+    "link": "#"
+  },
+  {
+    "id": "devlop",
+    "name": "开发版本【开发用】",
+    "description": "供开发者参考开发的模板-建议开发者开发的时候复制模板使用。建议把本模板放到最后",
+    "folderPath": "dev",
+    "thumbnail": "preview.jpg",
+    "author": "吃猫的鱼",
+    "link": "https://github.com/weidong-repo"
+  }
+]

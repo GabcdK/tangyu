@@ -1,0 +1,291 @@
+[
+  {
+    "name": "霍兰德职业兴趣测评",
+    "path": "h_sds",
+    "introduction": [
+      [
+        "可用于",
+        {
+          "type": "STRONG",
+          "text": "就业方向"
+        },
+        "的指导和",
+        {
+          "type": "STRONG",
+          "text": "高考填报志愿"
+        },
+        "时的专业选择。"
+      ],
+      [
+        "由美国职业指导专家霍兰德（John Holland）根据他本人大量的职业咨询经验及其职业类型理论编制的测评工具。霍兰德认为，个人职业兴趣特性与职业之间应有一种内在的对应关系。"
+      ]
+    ],
+    "warning": null,
+    "tags": {
+      "info": ["职业", "高考", "就业", "专业"],
+      "normal": ["自评"],
+      "warning": null,
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "大五人格测试",
+    "path": "neo_pi_r",
+    "introduction": [
+      [
+        "心理学者研究发现大约有五种特质可以涵盖人格描述的所有方面，即大五人格，也被称之为人格的海洋。"
+      ],
+      [
+        "大五人格问卷多用于正常人群，特别是应用于",
+        {
+          "type": "STRONG",
+          "text": "工作绩效领域"
+        },
+        "。一般要求测试者具有",
+        {
+          "type": "STRONG",
+          "text": "初中三年级以上"
+        },
+        "文化水平。"
+      ],
+      [
+        "大五人格是西方心理学界公认的一个人格特质模型，在多年的研究中被不断验证。"
+      ],
+      ["大五人格测试有多个版本，本测试为句子式的 NEO-PI-R。"]
+    ],
+    "warning": "适用于初中三年级以上文化水平的人群。",
+    "tags": {
+      "info": ["人格"],
+      "normal": ["自评"],
+      "warning": ["初三+"],
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "卡特尔16种人格因素问卷",
+    "path": "16pf",
+    "introduction": [
+      [
+        "从",
+        {
+          "type": "STRONG",
+          "text": "乐群、聪慧、自律、独立、敏感、冒险、怀疑"
+        },
+        "等 ",
+        {
+          "type": "STRONG",
+          "text": "16"
+        },
+        " 个相对独立的人格特点对人进行描绘，并可以了解应试者在",
+        {
+          "type": "STRONG",
+          "text": "环境适应、专业成就和心理健康"
+        },
+        "等方面的表现。在人事管理中，16PF 能够预测应试者的",
+        {
+          "type": "STRONG",
+          "text": "工作稳定性、工作效率和压力承受能力"
+        },
+        "等。可广泛应用于",
+        {
+          "type": "STRONG",
+          "text": "心理咨询、人员选拔和职业指导"
+        },
+        "的各个环节，为人事决策和人事诊断提供个人心理素质的参考依据。"
+      ]
+    ],
+    "warning": "本量表仅适用 16 岁以上的人群。",
+    "tags": {
+      "info": ["人格"],
+      "normal": ["自评"],
+      "warning": ["16+"],
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "九型人格测试",
+    "path": "ept",
+    "introduction": [
+      [
+        "九型人格测试问卷将有助于你更好地了解自身的优势和弱点，并知道在何种情形下你的行动将更为有效。同时，你还可以通过测评结论知道他人是如何看待他们自己的，以及相互间又是如何相处影响的。"
+      ],
+      [
+        "九型人格测试属于一种自我测试。九型人格测试主要用于帮助你有效地掌握个人的行为习惯，测试中所回答的问题答案没有好与坏之分、没有正确与错误之别，它仅反映你自己的个性和你的世界观。"
+      ]
+    ],
+    "warning": "此测试未被心理学界广泛认可，不能正确反映出测试者的人格情况",
+    "tags": {
+      "info": ["人格"],
+      "normal": ["自评"],
+      "warning": null,
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "艾森克人格问卷简式量表中国版",
+    "path": "epq_rsc",
+    "introduction": [
+      [
+        "艾森克人格问卷(Eysenck Personality Questionnaire, 简称EPQ)是英国伦敦大学心理系和精神病研究所艾森克教授编制的，归纳了三个人格的基本因素：",
+        {
+          "type": "STRONG",
+          "text": "内外向性"
+        },
+        "(E)、",
+        {
+          "type": "STRONG",
+          "text": "神经质"
+        },
+        "(又称情绪性)(N)和",
+        {
+          "type": "STRONG",
+          "text": "精神质"
+        },
+        "(又称倔强、讲求实际)(P)。"
+      ],
+      [
+        "三个人格度不但经过许多数学统计上的和行为观察方面的分析，而且也得到实验室内多种心理实验的考察，被广泛应用于医学、司法、教育和心理咨询等领域，适合各种人群测试。"
+      ],
+      [
+        "艾森克人格问卷简式量表中国版在原量表的基础上针对中国进行了修订，在保持甚至提高信度的同时精简了部分题目。"
+      ]
+    ],
+    "warning": "本量表仅适用 16 岁以上的人群。",
+    "tags": {
+      "info": ["人格"],
+      "normal": ["自评"],
+      "warning": ["16+"],
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "症状自评量表",
+    "path": "scl90",
+    "introduction": [
+      [
+        "《症状自评量表SCL90》是世界上",
+        {
+          "type": "STRONG",
+          "text": "最著名"
+        },
+        "的心理健康测试量表之一，是当前使用最为广泛的精神障碍和心理疾病门诊检查量表，将协助您从",
+        {
+          "type": "STRONG",
+          "text": "十个方面"
+        },
+        "来了解自己的心理健康程度。"
+      ]
+    ],
+    "warning": "本量表仅适用 16 岁以上的人群。",
+    "tags": {
+      "info": ["多症状"],
+      "normal": ["自评"],
+      "warning": ["16+"],
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "贝克抑郁自评量表",
+    "path": "bdi",
+    "introduction": [
+      [
+        "贝克抑郁自评量表BDI（BDI-II是第二版）是抑郁自评量表中",
+        {
+          "type": "STRONG",
+          "text": "最著名的量表"
+        },
+        "之一，被广泛运用于抑郁心理测试筛查。"
+      ]
+    ],
+    "warning": null,
+    "tags": {
+      "info": ["抑郁"],
+      "normal": ["自评"],
+      "warning": null,
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "抑郁自评量表",
+    "path": "sds",
+    "introduction": [
+      [
+        "抑郁自评量表(Self-Rating Depression Scale，SDS)是由美国杜克大学医学院的 William W. K. Zung 于 1965 年编制的，是目前应用",
+        {
+          "type": "STRONG",
+          "text": "最广泛"
+        },
+        "的抑郁自评量表之一，能有效地反映抑郁状态的有关症状及其严重程度和变化情况。"
+      ]
+    ],
+    "warning": null,
+    "tags": {
+      "info": ["抑郁"],
+      "normal": ["自评"],
+      "warning": null,
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "焦虑自评量表",
+    "path": "sas",
+    "introduction": [
+      [
+        "本量表是根据Zung于1971年编制的“焦虑自评量表（Self—Rating Anxiety Scale，SAS）改编而成，可为临床心理咨询、诊断、治疗以及病理心理机制的研究提供科学依据。本测验应用范围颇广，适用于各种职业、文化阶层及年龄段的正常人或各类精神病人。"
+      ]
+    ],
+    "warning": null,
+    "tags": {
+      "info": ["焦虑"],
+      "normal": ["自评"],
+      "warning": null,
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "耶鲁布朗强迫症量表",
+    "path": "y_bocs",
+    "introduction": [
+      [
+        "耶鲁布朗强迫量表是美国 GOODMAN 等人根据 DSM-III-R 诊断标准而制定的专门测定强迫症状严重程度的量表，是临床上使用的评定强迫症的主要量表之一。"
+      ]
+    ],
+    "warning": null,
+    "tags": {
+      "info": ["强迫"],
+      "normal": ["自评"],
+      "warning": null,
+      "error": null
+    },
+    "disabled": false
+  },
+  {
+    "name": "汉密尔顿抑郁量表",
+    "path": "hamd",
+    "introduction": [
+      [
+        "汉密尔顿抑郁量表(Hamilton Depression Scale，HAMD)是由 Hamilton 编制，是临床上评定抑郁状态时应用得最为普遍的量表。"
+      ],
+      [
+        "量表是 2 4项版本，方法简单，标准明确，便于掌握。适用于有抑郁症状的成人。总分能够较好的反映疾病严重程度，也能很好的衡量治疗效果，是经典和被公认的抑郁评定量表。"
+      ]
+    ],
+    "warning": "此为医用量表，包含心理学和精神病学专用词语，仅供心理科和精神科医生、实习生使用，如需自评抑郁状态，请使用抑郁自评量表(SDS)",
+    "tags": {
+      "info": null,
+      "normal": null,
+      "warning": ["医用"],
+      "error": null
+    },
+    "disabled": false
+  }
+]
