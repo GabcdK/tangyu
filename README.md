@@ -1,4 +1,10 @@
-# AI 智能简历 & 职业生涯规划平台 (AI Career Platform)
+# 豫唐 AI 智能简历 & 职业生涯规划平台 (AI Career Platform)
+
+[![GitHub Stars](https://img.shields.io/github/stars/tcshowhand/student)](https://github.com/tcshowhand/student/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/tcshowhand/student)](https://github.com/tcshowhand/student/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/tcshowhand/student)](https://github.com/tcshowhand/student/issues)
+[![GitHub Solved Issues](https://img.shields.io/github/issues-closed/tcshowhand/student)](https://github.com/tcshowhand/student/issues?q=is%3Aissue+is%3Aclosed)
+[![GitHub Last Commit](https://img.shields.io/github/last-commit/tcshowhand/student)](https://github.com/tcshowhand/student/commits/main)
 
 > ** 赋能每一位求职者，从简历到职业规划的全链路智能解决方案。**
 >
@@ -7,6 +13,10 @@
 ## 项目简介 (Introduction)
 
 本项目是一款面向未来的 **智能职场助手**。它不仅是一个在线简历编辑器，更是一个集成了 AI 辅导、心理测评和职业规划的一站式平台。我们致力于通过技术手段，解决求职过程中"简历难写"、"排版繁琐"、"自我认知不清"等核心痛点，帮助用户以最佳状态面对职场挑战。
+
+## 在线体验
+
+项目链接： [https://www.ytecn.com/student/](https://www.ytecn.com/student/)
 
 ## 核心功能 (Key Features)
 
