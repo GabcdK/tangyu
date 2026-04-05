@@ -7,7 +7,7 @@ const routes: Array<RouteRecordRaw> = [
     path: '/',
     name: 'home',
     component: () => import('@/views/home/index.vue'),
-    meta: { title: 'AI 简历 - 智能简历生成器 & 在线简历制作' }
+    meta: { title: 'AI 简历 - 智能简历生成器 & 在线简历制作 & ai简历官网' }
   },
   {
     path: '/editor',
