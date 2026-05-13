@@ -10,10 +10,11 @@ self.onmessage = async (event) => {
     const response = await fetch(API_URL, {
       method: "POST",
       headers: {
-        Authorization: `Bearer ${userApiKey}`, // 认证信息
+        Authorization: `Bearer ${userApiKey}`,
         "Content-Type": "application/json",
       },
       body: JSON.stringify(requestData),
+      credentials: "include", // 👈 加上这一行，允许携带 Cookie
     });
     if (response.status === 401) {
       self.postMessage({

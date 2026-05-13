@@ -124,19 +124,30 @@ ${JSON.stringify(template, null, 2)}
             onProgress(text);
             if (isComplete) {
                 try {
-                    // Try to clean up the response if it contains markdown code blocks
+                    // --- 【核心修复】强力清洗逻辑 ---
                     let jsonStr = finalResponse.trim();
-                    if (jsonStr.startsWith("```json")) {
-                        jsonStr = jsonStr.replace(/^```json/, "").replace(/```$/, "");
-                    } else if (jsonStr.startsWith("```")) {
-                        jsonStr = jsonStr.replace(/^```/, "").replace(/```$/, "");
+
+                    // 1. 移除 Markdown 标记
+                    jsonStr = jsonStr.replace(/```json/g, '').replace(/```/g, '').trim();
+
+                    // 2. 【新增】暴力截取：找到第一个 '{' 和最后一个 '}'
+                    // 这能防止 AI 在 JSON 前后说废话（如“好的，这是你的简历...”）
+                    const firstBracket = jsonStr.indexOf('{');
+                    const lastBracket = jsonStr.lastIndexOf('}');
+
+                    if (firstBracket === -1 || lastBracket === -1) {
+                        throw new Error("未找到 JSON 结构");
                     }
+
+                    // 截取中间部分
+                    jsonStr = jsonStr.substring(firstBracket, lastBracket + 1);
+                    // --------------------------------
 
                     const resumeData = JSON.parse(jsonStr);
                     resolve(resumeData);
                 } catch (e) {
-                    console.error("Failed to parse generated resume JSON:", finalResponse);
-                    reject(new Error("生成失败：AI 返回的数据格式不正确"));
+                    console.error("AI 返回的原始内容:", finalResponse); // 方便你调试
+                    reject(new Error("生成失败：AI 返回的数据无法解析，请重试"));
                 }
             }
         });

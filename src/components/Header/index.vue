@@ -36,7 +36,8 @@
         </li>
       </ul>
     </nav>
-    <LoginModal v-if="showLoginModal" @close="showLoginModal = false" />
+    <!-- 找到这一行，直接注释掉 -->
+<!-- <LoginModal v-if="showLoginModal" @close="showLoginModal = false" /> -->
   </header>
 </template>
 
@@ -55,7 +56,8 @@ const handleLoginClick = () => {
             userStore.logout();
         }
     } else {
-        showLoginModal.value = true;
+         // showLoginModal.value = true;  <-- 把这一行注释掉或者删掉
+        alert("已跳过登录，直接开始制作简历！"); // 可选：给用户一个提示
     }
 }
 </script>

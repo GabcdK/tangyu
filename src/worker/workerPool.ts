@@ -49,24 +49,33 @@ export class WorkerPool {
    * @param API_URL  请求 API 地址
    * @param onResponse  结果回调
    */
-  execute(
-    messages: DialogueHistory,
-    userApiKey: string,
-    model: string,
-    API_URL: string,
-    onResponse: (responseText: string, isComplete: boolean) => void,
-  ): void {
-    const taskId = this.nextTaskId++;
-    this.queue.push({
-      taskId,
-      messages,
-      userApiKey,
-      model,
-      API_URL,
-      onResponse,
-    });
-    this.processQueue();
-  }
+ execute(
+        messages: DialogueHistory,
+        userApiKey: string,
+        model: string,
+        API_URL: string,
+        onResponse: (responseText: string, isComplete: boolean) => void
+    ): void {
+        const taskId = this.nextTaskId++;
+
+        // ================== 在这里添加修复逻辑 ==================
+        // 强制把 URL 替换为相对路径，确保走 Vite 代理
+        const proxyUrl = '/api/v1/chat/completions';
+        // ====================================================
+
+        this.queue.push({
+            taskId,
+            messages,
+            userApiKey,
+            model,
+            // 👇 使用修复后的路径，而不是外面的 API_URL
+            API_URL: proxyUrl,
+            onResponse,
+        });
+
+        // 只需要调用处理方法即可，不要加 .catch
+        this.processQueue();
+    }
 
   /**
    * 处理任务队列

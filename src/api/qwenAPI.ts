@@ -12,5 +12,12 @@ const model = computed(() => settingsStore.modelName);
 const workerPool = new WorkerPool(4);
 export async function sendToQwenAIDialogue(messages: DialogueHistory,
   onResponse: (responseText: string, isComplete: boolean) => void): Promise<void> {
-  workerPool.execute(messages, userApiKey.value, model.value, API_URL.value, onResponse);
+// qwenAPI.ts
+workerPool.execute(
+  messages,
+  userApiKey.value,
+  model.value,
+  '/api/v1/chat/completions', // 👈 这里改成标准的 v1 路径
+  onResponse
+);
 }
